@@ -1,4 +1,4 @@
-# fix-task-font
+# FixTaskFont
 
 A small FreeCAD add-on that adds a **Task panel** font-size setting under
 **Preferences/Settings → Display → Task panel**.
