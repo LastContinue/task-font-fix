@@ -1,4 +1,4 @@
-# FixTaskFont
+# fix-task-font
 
 A small FreeCAD add-on that adds a **Task panel** font-size setting under
 **Preferences/Settings → Display → Task panel**.
@@ -12,7 +12,7 @@ While the target audience is macOS user, this plugin should work on other system
 
 ## Usage
 
-1. Copy the `FixTaskFont` folder into FreeCAD's user `Mod` folder. Create the
+1. Copy the `fix-task-font` folder into FreeCAD's user `Mod` folder. Create the
    folder if it does not exist yet.
 
    - **macOS:** `~/Library/Application Support/FreeCAD/v26-3/Mod/`
